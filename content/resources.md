@@ -8,6 +8,12 @@ Psychology themes.
 These are not homework assignments. They are public doors into the ideas behind
 the essays.
 
+## Family Learning
+
+- [Socialization processes in the family: Social and emotional development](https://pubmed.ncbi.nlm.nih.gov/20731599/),
+  Joan Grusec. A research review of family socialization. It supports the
+  discussion of family learning without validating GSP's full formulation.
+
 ## Understanding Stress And Access
 
 - [Stress signalling and prefrontal function](https://doi.org/10.1038/nrn2648),

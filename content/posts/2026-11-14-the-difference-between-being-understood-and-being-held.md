@@ -268,10 +268,6 @@ remaining in an unsafe situation.
 
 ## Sources and Further Reading
 
-- Generative Systems Psychology corpus. [Affective Dwell Capacity](https://github.com/PGCC-Org/corpus/blob/5fa0800119ec4c227a2618c83b0663f35ae99089/concepts/being-human/affective-dwell-capacity.md).
-  Framework definition and placement within temperament under pressure.
-  The corpus's internal status and confidence labels do not establish
-  independent scientific validation.
 - Strauss, C., Lever Taylor, B., Gu, J., Kuyken, W., Baer, R., Jones, F.,
   & Cavanagh, K. (2016). [What is compassion and how can we measure it?
   A review of definitions and measures](https://pubmed.ncbi.nlm.nih.gov/27267346/).

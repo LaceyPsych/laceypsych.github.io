@@ -142,6 +142,24 @@ treatment, or implying that a blog can replace professional support.
 
 Include the site's educational boundary note or an equivalent boundary section.
 
+## Public References and Framework Attribution
+
+Public-facing references must give a reader a usable source without repository
+membership. Check access without authentication before publication. A public
+abstract or bibliographic record may be used when full text requires a library
+or subscription; do not describe it as free full text unless verified.
+
+Private Wiki/Knowledge Graph entries can remain internal provenance, but should
+not be public further-reading links. Cite established research for the narrower
+claims it supports. Keep development of GSP theory and terminology in the corpus;
+do not publish new definitions or a theory/terms introduction until the author
+explicitly authorizes it after that development. For the present citation repair,
+use plain-language family-learning research instead of an unsupported formal label.
+
+Distinguish prior research on a process from the GSP name and theoretical
+organization of that process. A canonical internal definition establishes the
+framework's intended meaning, not independent scientific validation.
+
 ## Publication Checklist
 
 - [ ] The post is faithful to the GSP LLM Wiki.

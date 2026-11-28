@@ -331,3 +331,35 @@ complete account. No new medical, epigenetic, or neural-rewiring claim is made.
 
 Publication authorized after these targeted refinements by the author's
 complete editorial review. No further substantial review cycle requested.
+
+## Public reference correction — 2026-11-27
+
+Reader feedback identified inaccessible citations. GitHub repository metadata
+confirms `PGCC-Org/corpus` is private. Anonymous retrieval failed; private
+visibility, rather than a transient HTTP status alone, establishes the access
+problem. No repository settings or corpus source records were changed.
+
+The author instructed that GSP terms and theory must be developed with the
+corpus before publication. A proposed public introduction was removed before
+commit or publication. No new theory page, public term definition, or related
+navigation link is included in this correction.
+
+- Removed three private corpus links from Essay 10 and one from Essay 09.
+  Pinned source snapshots and earlier provenance remain internal traceability.
+- Replaced the formal Family Reinforcement Architecture paragraph in Essay 10
+  with plain-language family-socialization research; no new GSP formulation
+  is presented as an established research construct.
+- Added Grusec (2011), *Socialization processes in the family: Social and
+  emotional development*, *Annual Review of Psychology* 62:243–269,
+  DOI `10.1146/annurev.psych.121208.131650`, PMID 20731599. Existing canonical
+  source key: `src-grusec-2011-family-socialization`. The public record supports
+  socialization, children's interpretations, bidirectionality, and multiple
+  developmental influences; it does not validate GSP as a whole.
+- Added the public family-socialization research record to Resources.
+- Preserved all six health sources, both essays' approved narratives, and
+  required passages. No replacement private reader reference is introduced.
+- Added the author's corpus-first publication restriction and signed-out
+  source-access checks to the editorial style guide.
+
+Status: citation-repair PR in preparation. Public GSP theory and terminology
+work is deferred to the corpus and requires explicit publication authorization.

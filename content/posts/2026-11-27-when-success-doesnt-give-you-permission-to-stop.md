@@ -14,6 +14,7 @@ knowledge_map_title: "When Achievement Does Not Create Rest"
 knowledge_map_row: 80
 corpus_snapshot: "a9f665816cef1a25119a78566317bdd65d3a773d"
 source_ids:
+  - src-grusec-2011-family-socialization
   - src-mcewen-1998-stress-mediators
   - src-li-2020-long-hours-ihd
   - src-ottaviani-2016-perseverative-cognition
@@ -140,9 +141,13 @@ This fictional history does not explain every part of Mira's ambition or tell us
 what her parents intended. It gives us one possible environment in which
 competence, independence, and protection became closely connected.
 
-GSP's Family Reinforcement Architecture describes family as a repeated learning
-environment. Modeling, instruction, approval, correction, protection, and
-obligation can make some expectations and coping responses more accessible.
+Families are repeated learning environments. In a review of
+[family socialization](https://pubmed.ncbi.nlm.nih.gov/20731599/), Grusec describes
+how children interpret interactions and how parent-child relationships,
+development, and sociocultural influences participate in learning. Children
+also help shape those interactions. This gives us a research basis for
+considering family learning without treating Mira's history as a complete
+explanation of her ambition.
 
 Families participate in a broader environment too. Workplaces, schools, economic
 conditions, and cultural expectations can reward availability and make dependence
@@ -321,10 +326,10 @@ responsibilities.
 
 ## Sources and Further Reading
 
-- GSP corpus: [V11 terminology reconciliation](https://github.com/PGCC-Org/corpus/blob/a9f665816cef1a25119a78566317bdd65d3a773d/docs/anima-v11-registry-reconciliation.md),
-  retaining Self-Actualization as a moving horizon;
-  [Family Reinforcement Architecture](https://github.com/PGCC-Org/corpus/blob/a9f665816cef1a25119a78566317bdd65d3a773d/concepts/being-human/family-reinforcement-architecture.md);
-  [Coping Accessibility](https://github.com/PGCC-Org/corpus/blob/a9f665816cef1a25119a78566317bdd65d3a773d/concepts/being-human/coping-accessibility.md).
+- Grusec, J. E. (2011). [Socialization processes in the family: Social and
+  emotional development](https://pubmed.ncbi.nlm.nih.gov/20731599/).
+  *Annual Review of Psychology*, 62, 243–269. Research on family socialization,
+  children's interpretations, and interacting developmental influences.
 - Li, J., et al. (2020). [Long working hours and ischaemic heart disease:
   WHO/ILO systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/32505014/).
   *Environment International*, 142, 105739.
