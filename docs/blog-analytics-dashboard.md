@@ -30,9 +30,9 @@ Suggested cadence:
 
 | Metric | Current Total | Notes |
 |---|---:|---|
-| Published Posts | 8 | Counted from `content/posts/` on 2026-10-15. |
+| Published Posts | 10 | Inventory includes Essay 09 (2026-11-14) and Essay 10 (2026-11-27); readership totals below remain the October 15 snapshot. |
 | Site Visits | 67 | GoatCounter visits across all tracked paths. |
-| Blog-post Visits | 27 | Sum of the eight post paths below. |
+| Blog-post Visits | 27 | Sum of the original eight measured post paths. |
 | Total Views | TBD | Requires analytics source. |
 | Total Unique Visitors | TBD | Requires analytics source. |
 | Current Followers | TBD | Requires platform-specific source. |
@@ -42,7 +42,9 @@ Suggested cadence:
 | Total Shares | TBD | Requires platform-specific source. |
 | Total Backlinks | TBD | Requires backlink/search source. |
 
-**Last Updated:** 2026-10-15
+**Inventory Updated:** 2026-11-27
+
+**Last Metrics Updated:** 2026-10-15
 
 **Reporting Period:** 2026-08-14–2026-10-15; current day partial.
 
@@ -69,6 +71,9 @@ Period totals are not lifetime counts. Zero means the post path was absent from
 the complete listing for this period. Publication-relative 24-hour, 7-day, and
 30-day windows have not been reconstructed; TBD does not mean zero.
 
+The two November essays fall outside this reporting snapshot; their metrics
+remain TBD and are not included in its totals or rankings.
+
 ## Blog Performance
 
 | # | Blog Title | Arc / Category | Published | 24-Hour Views | 7-Day Views | 30-Day Views | Period Visits | Followers Gained | Comments | Shares | Backlinks | Status |
@@ -81,6 +86,8 @@ the complete listing for this period. Publication-relative 24-hour, 7-day, and
 | 06 | Your Spreadsheet Is Trying To Protect You | Access and Dysregulation | 2026-08-05 | TBD | TBD | TBD | 1 | TBD | TBD | TBD | TBD | Published |
 | 07 | Context Activates the Person | Theory Core | 2026-09-25 | TBD | TBD | TBD | 9 | TBD | TBD | TBD | TBD | Published |
 | 08 | Dysregulation Is Disrupted Access | Access and Dysregulation | 2026-10-13 | TBD | TBD | TBD | 8 | TBD | TBD | TBD | TBD | Published |
+| 09 | The Difference Between Being Understood and Being Held | Love, Safety, and Repair | 2026-11-14 | TBD | TBD | TBD | Outside period | TBD | TBD | TBD | TBD | Published |
+| 10 | When Success Doesn't Give You Permission to Stop | Meaning and Self-Actualization | 2026-11-27 | TBD | TBD | TBD | Outside period | TBD | TBD | TBD | TBD | Published |
 
 
 ## Editorial Style Compliance
@@ -95,6 +102,9 @@ the complete listing for this period. Publication-relative 24-hour, 7-day, and
 | Needs Are Not a Staircase | Yes | Yes | Yes | Yes | Aligned | Primary concept is Need Conflict; dominant need, secondary need, need accessibility, goal conflict, and constraint architecture stay secondary. Maslow is treated historically, not as a target. |
 | Context Activates the Person | Not reassessed | Not reassessed | Not reassessed | Not reassessed | Not reassessed | Analytics update only; see #27. |
 | Dysregulation Is Disrupted Access | Not reassessed | Not reassessed | Not reassessed | Not reassessed | Not reassessed | Analytics update only; see #108. |
+
+| The Difference Between Being Understood and Being Held | Not reassessed | Not reassessed | Not reassessed | Not reassessed | Not reassessed here | Published through #126; inventory backfill only. |
+| When Success Doesn't Give You Permission to Stop | Yes | Yes | Yes | Yes | Targeted refinements completed | Self-Actualization moving horizon; legitimate growth/protection can coexist; structural constraints, recursive feedback and specific research limits retained. |
 
 For every new published blog, add a row here before marking the issue complete.
 
@@ -168,6 +178,9 @@ establish durable topic preferences.
 3. TBD
 
 ## Performance by Arc
+
+This table describes the eight-post October 15 snapshot. November posts are
+excluded from these historical denominators and period averages.
 
 | Arc / Category | Published Posts | Period Visits | Average Visits per Post | Followers Gained | Strongest Post |
 |---|---:|---:|---:|---:|---|

@@ -13,6 +13,7 @@ themes. It is an editorial aid, not a public taxonomy.
 | Context activates the person | `context-activation`, `domain-specific-selfhood`, `context-dependent-contradiction`, `psychological-access`, `generated-outputs-model` | Maya can pause and answer plainly with trusted colleagues, then overexplains and agrees to a family plan she does not want; each setting changes what feels costly and accessible | `src-mischel-shoda-1995-caps`, [Shoda, Mischel, and Wright (1994)](https://pubmed.ncbi.nlm.nih.gov/7965613/) |
 | Dysregulation is disrupted access | `dysregulation`, `access-systems`, `physiological-access`, `psychological-access`, `executive-access-under-stress`, `generated-outputs-model` | After interrupted sleep and a crowded school morning, Mara speaks sharply to her five-year-old daughter, Ada; the child's reaction prompts Mara to consider the gap between what she knows and what she could use in the moment | `src-arnsten-2009-stress-prefrontal`, `src-cao-2025-sleep-loss-executive-function`, [Palmer et al. (2024)](https://pubmed.ncbi.nlm.nih.gov/38127505/) |
 | The difference between being understood and being held | `affective-dwell-capacity`, `temperament-under-pressure`, `generated-outputs-model` | Rowan and Alex, a fictional couple, discuss a difficult meeting; explanation and advice close the conversation before the speaker has finished; an invitation to continue offers a possible repair | `src-architecture-being-human`, [Strauss et al. (2016)](https://pubmed.ncbi.nlm.nih.gov/27267346/), [Itzchakov et al. (2023)](https://doi.org/10.1177/01461672221100369) |
+| When success doesn't give you permission to stop | Self-Actualization moving-horizon terms (corpus reconciliation); `family-reinforcement-architecture`, `coping-accessibility`, `current-body-state`, `generated-outputs-model` | Mira receives a promotion, then begins preparing before the celebration; the achieved milestone and expected relief diverge | Issue #117 / source workbook row 80; McEwen (1998), Li et al. (2020), Ottaviani et al. (2016), Wendsche and Lohmann-Haislah (2017), Tonietto et al. (2021), Palmer et al. (2024); reference keys and limits below |
 | Why the same person is calm at brunch and panicked in a status meeting | Context activation, CAPS if-then signatures | "I am not inconsistent; my contexts have different meanings." | `src-mischel-shoda-1995-caps`, `psychology-pipeline` |
 | The apology draft that became a novel | People-pleasing, relatedness, esteem, suppression | Slack/email repair spiral after perceived disapproval | `src-young-2003-schema-therapy`, `src-lazarus-folkman-1984-coping`, `src-gross-john-2003-erq` |
 | When "just make a decision" makes it harder | Decision style, risk aversion, uncertainty tolerance | Restaurant choice, job offer, budget, roadmap decision | `src-scott-bruce-1995-gdms`, DOSPERT/GDMS instrument graph |
@@ -251,3 +252,82 @@ This supersedes the earlier note about an incomplete supplied review.
   to fit the 8–10-minute target, rather than adding communication techniques.
 - The complete Hugo draft is submitted in a new PR for final editorial review.
   The opening is approved; final essay approval and publication remain pending.
+
+## Blog Map 80 / Essay 10: When Success Doesn't Give You Permission to Stop
+
+Source issue: [#117](https://github.com/LaceyPsych/laceypsych.github.io/issues/117),
+imported from [#98](https://github.com/LaceyPsych/laceypsych.github.io/issues/98),
+source workbook topic row 80. Original mapped title: **When Achievement Does Not
+Create Rest**. The author selected the alternative public title during editorial
+review. Primary map anchor is Self-Actualization / Goal Disillusionment; the
+finished essay centers **Self-Actualization as a moving horizon**, with the
+expectation/achievement discrepancy making that concept concrete.
+
+Source-reviewed 2026-11-27 against current corpus snapshot
+`a9f665816cef1a25119a78566317bdd65d3a773d`:
+
+- `docs/anima-v11-registry-reconciliation.md` retains the V8 moving-horizon
+  Self-Actualization terms; `docs/anima-v11-corpus-gap-table.md` records the ten
+  retained terms. No standalone `self-actualization` page/node was found in
+  this snapshot. Accordingly, the article uses plain primary-concept metadata
+  and cites the reconciliation; it does not invent a formal definition,
+  graph ID, clinical construct, or new class of achievers.
+- `concepts/being-human/family-reinforcement-architecture.md`: family as a
+  repeated learning environment, including modeling, approval, correction,
+  protection, and obligation. FRA01 connects achievement to possible safety,
+  identity, or belonging meanings; explicit fictional history supplies context.
+  The essay does not infer parental intent, demographics, or sole causation.
+- `concepts/being-human/cultural-reinforcement-architecture.md`: wider norms
+  and material conditions can reinforce or constrain options; families may
+  amplify, resist, or reinterpret cultural expectations.
+- `concepts/being-human/coping-accessibility.md`: knowing how to rest and
+  reaching that response under current pressure differ. Developed capability,
+  present access, and realistic opportunity are distinguished in the essay.
+- `concepts/being-human/current-body-state.md` and
+  `concepts/being-human/generated-outputs-model.md`: current physiological
+  conditions can affect access; generated responses have consequences. The
+  recursive story remains illustrative, not a validated individual prediction.
+- `concepts/being-human/desire-reorganization.md`: supporting developmental
+  connection only; not expanded into a second primary theory.
+
+### Reference keys and verified claim scope
+
+Except for the existing corpus key `src-mcewen-1998-stress-mediators`, the keys
+below are article-local bibliographic identifiers, not newly created corpus
+source records. Each maps to a public paper in the article's further reading.
+
+| Article source ID | Paper / stable locator | Claim used and boundary |
+|---|---|---|
+| `src-mcewen-1998-stress-mediators` | McEwen (1998), *NEJM* 338:171–179; DOI `10.1056/NEJM199801153380307`; PMID 9428819 | Review of adaptive and damaging stress mediation / cumulative load; not an individual disease finding. |
+| `src-li-2020-long-hours-ihd` | Li et al. (2020), *Environment International* 142:105739; DOI `10.1016/j.envint.2020.105739`; PMID 32505014 | WHO/ILO systematic review: elevated IHD risk for >=55 versus 35–40 weekly hours; observational exposure evidence, not inferred motive. |
+| `src-ottaviani-2016-perseverative-cognition` | Ottaviani et al. (2016), *Psychological Bulletin* 142(3):231–259; DOI `10.1037/bul0000036`; PMID 26689087 | Meta-analysis of experimental/correlational physiological findings about worry/rumination; ordinary planning is not automatically rumination and markers are not diagnoses. |
+| `src-wendsche-2017-detachment` | Wendsche and Lohmann-Haislah (2017), *Frontiers in Psychology* 7:2072; DOI `10.3389/fpsyg.2016.02072`; PMID 28133454 | Associations with reported recovery, sleep, exhaustion and discomfort; average physiological-stress association was not significant. |
+| `src-tonietto-2021-leisure-wasteful` | Tonietto, Malkoc, Reczek and Norton (2021), *JESP* 97:104198; DOI `10.1016/j.jesp.2021.104198` | Correlational belief findings and experimental reduced enjoyment for pleasure-directed leisure; not proof of inherited vigilance or disease. |
+| `src-palmer-2024-sleep-emotion` | Palmer et al. (2024), *Psychological Bulletin* 150(4):440–463; DOI `10.1037/bul0000410`; PMID 38127505 | Experimental sleep-loss synthesis: reduced positive affect, increased anxiety symptoms, varied other outcomes; not a claim of stable temperament change. |
+
+Research details were checked against PubMed/publisher records and abstracts;
+the leisure paper was also read from the author-hosted full text. The review
+of evidence supports specific components, not independent validation of GSP's
+complete account. No new medical, epigenetic, or neural-rewiring claim is made.
+
+### Editorial completion
+
+- Preserved Mira/Daniel's opening, the exact italic question after the promotion,
+  the dependable-child passage, and the exact final reflection question.
+- Made the distinction between an achieved goal and accessible security,
+  recognition, relief, or rest explicit. Chosen growth and protective pursuit
+  can coexist; neither is a new formal category.
+- Differentiated this essay from Need Conflict (#26) and protective planning
+  (#99), with links to both. No repeated foundational explanation.
+- Preserved real household and workplace demands. Insight alone is not
+  presented as resolving structural constraints.
+- Consolidated broad causal/prediction limits in the boundary note, retaining
+  study-specific limits where they matter.
+- Retained the possible feedback progression through recovery, emotional
+  functioning, relationships/support, and later coping.
+- Kept the conclusion reflective rather than a list of techniques.
+- No simulator run: this is an authored fictional illustration. No private
+  stories, family records, or client material were accessed or used.
+
+Publication authorized after these targeted refinements by the author's
+complete editorial review. No further substantial review cycle requested.
