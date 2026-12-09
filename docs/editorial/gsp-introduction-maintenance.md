@@ -1,7 +1,7 @@
 # Maintaining the living GSP introduction
 
 The introduction is `content/posts/2026-12-08-why-i-am-developing-generative-systems-psychology.md`.
-It is currently a draft. Its intended stable route is
+First published December 8, 2026. Its stable route is
 `/posts/why-i-am-developing-generative-systems-psychology/`.
 
 ## What stays stable

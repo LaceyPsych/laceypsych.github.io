@@ -3,13 +3,13 @@ title: "Why I Am Developing Generative Systems Psychology"
 date: 2026-12-08
 lastmod: 2026-12-08
 author: Lacey
-draft: true
+draft: false
 slug: "why-i-am-developing-generative-systems-psychology"
 tags: ["generative systems psychology", "research", "development", "about the author"]
 series: ["Generative Systems Psychology"]
 summary: "The questions behind GSP, the experiences I bring to the work, and how this developing project will continue to change. A living introduction, without the technical terminology."
 description: "Lacey introduces her ongoing GSP work, counseling psychology education, health psychology research, psychological consulting experience, and how this developing project will be updated."
-review_status: "draft — pending author review; not for publication"
+review_status: "author-approved for publication"
 source_release_reviewed: "Author-supplied V11.1 materials, continuing research backlog, and development guide"
 source_reviewed: 2026-12-08
 terminology_posture: "plain-language introduction; formal terminology reserved for corpus development"
@@ -182,12 +182,10 @@ possible, while keeping the whole person and their circumstances in view?**
 
 ## Development Note
 
-This draft was prepared on December 8, 2026, using the supplied V11.1 release
-materials, the continuing research backlog, and a guide to the structured
-modeling work. My background section also incorporates the education, health
-psychology research, and psychological consulting experience I supplied for this
-introduction. It awaits my review before publication. This note identifies the
-materials reviewed, not the date the project began or a claim that every later research item is implemented.
+First published on December 8, 2026. This introduction reflects the reviewed
+V11.1 materials, the continuing research backlog, and a guide to the structured
+modeling work. This note identifies the materials reviewed, not the date the
+project began or a claim that every later research item is implemented.
 
 ## Sources and Further Reading
 
