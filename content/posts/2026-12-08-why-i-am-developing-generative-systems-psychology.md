@@ -8,9 +8,9 @@ slug: "why-i-am-developing-generative-systems-psychology"
 tags: ["generative systems psychology", "research", "development", "about the author"]
 series: ["Generative Systems Psychology"]
 summary: "The questions behind GSP, the experiences I bring to the work, and how this developing project will continue to change. A living introduction, without the technical terminology."
-description: "Lacey introduces her ongoing GSP work, her counseling psychology and professional background, its developing research basis, and how this page will be updated."
+description: "Lacey introduces her ongoing GSP work, counseling psychology education, health psychology research, psychological consulting experience, and how this developing project will be updated."
 review_status: "draft — pending author review; not for publication"
-source_release_reviewed: "Author-supplied V11.1 materials and continuing research backlog"
+source_release_reviewed: "Author-supplied V11.1 materials, continuing research backlog, and development guide"
 source_reviewed: 2026-12-08
 terminology_posture: "plain-language introduction; formal terminology reserved for corpus development"
 source_ids:
@@ -23,12 +23,11 @@ arrives. They can be confident at work and uncertain at home. They can work towa
 a goal for years, reach it, and discover that the relief they expected has not
 arrived with it.
 
-These are the kinds of questions behind Generative Systems Psychology, or GSP.
+What would we need to understand to explain those differences?
 
-I am developing GSP as a continuing research and theory-building project: an
-effort to understand how different influences come together to shape human
-experience and behavior, and how what happens next can change the conditions
-around a future response.
+Generative Systems Psychology, or GSP, is my continuing effort to examine how the
+person, their history, and their present circumstances interact—and how the
+consequences of one response become part of what happens next.
 
 This page introduces the work and my reasons for pursuing it. I will return to
 it as the project develops, so readers can understand what has changed without
@@ -36,13 +35,15 @@ having to learn its technical vocabulary.
 
 ## The Background I Bring
 
-I hold an MA in counseling psychology and worked as a therapist for a few years
-before moving into the financial world.
+I hold an MA in counseling psychology. My education includes cognitive behavioral
+approaches and family systems. I worked as a therapist for a few years before
+moving into the financial world, and my background also includes research in
+health psychology and psychological consulting work.
 
-That education and professional experience are part of what I bring to this
-project. So are immigration, hardship, and the learning that comes through life
-experience. They inform the questions I ask and the perspectives I want the work
-to keep in view.
+That education, research, and professional experience are part of what I bring
+to this project. So are immigration, hardship, and the learning that comes through
+life experience. Together, they inform the questions I ask and the perspectives
+I want the work to keep in view.
 
 Moving between professional settings also brings a reason to pay attention to
 what each setting makes visible. A psychological account can become incomplete
@@ -79,9 +80,11 @@ understanding.
 
 ## Building With Existing Knowledge
 
-The fields informing this work have long histories. Psychology, health research,
-developmental research, and social science already offer important ways to study
-people within their circumstances.
+The fields informing this work have long histories. Cognitive behavioral
+approaches, family systems, health psychology, developmental research, and social
+science offer different ways to examine people within their circumstances. The
+question for GSP is how to keep those contributions connected while taking their
+differences and limits seriously.
 
 For example, George Engel's [biopsychosocial proposal](https://pubmed.ncbi.nlm.nih.gov/847460/)
 argued for a broader account of health and illness. Walter Mischel and Yuichi
@@ -101,10 +104,14 @@ the broad question of how interacting influences generate different responses.
 Subsequent revisions made more room for differences in development, bodily
 condition, relationships, social expectations, and actual opportunities.
 
-Other revisions worked through structured examples and checked whether the
-proposed account stayed internally consistent when circumstances changed. More
-recent materials place greater emphasis on how a response can have consequences
-that become part of the next situation.
+The development work has also used structured examples of imaginary people to
+ask whether an explanation stays consistent when circumstances change. That
+includes keeping track of where a claim comes from, how certain it is, and what
+might support a different account. These examples are modeling exercises, not
+observations of real people.
+
+More recent materials place greater emphasis on how a response can have
+consequences that become part of the next situation.
 
 The supplied release record is not a complete, contemporaneous history of every
 early stage. Some early periods still need to be reconstructed from archived
@@ -176,9 +183,11 @@ possible, while keeping the whole person and their circumstances in view?**
 ## Development Note
 
 This draft was prepared on December 8, 2026, using the supplied V11.1 release
-materials and the continuing research backlog. It awaits my review before
-publication. This note identifies the materials reviewed, not the date the
-project began or a claim that every later research item is implemented.
+materials, the continuing research backlog, and a guide to the structured
+modeling work. My background section also incorporates the education, health
+psychology research, and psychological consulting experience I supplied for this
+introduction. It awaits my review before publication. This note identifies the
+materials reviewed, not the date the project began or a claim that every later research item is implemented.
 
 ## Sources and Further Reading
 

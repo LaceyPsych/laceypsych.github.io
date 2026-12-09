@@ -119,3 +119,26 @@ its URL and initial publication date; meaningful revisions update `lastmod`,
 source review/baseline fields, and its public development note. Version updates
 require source reconciliation and author review, not automatic publication of
 new terminology. No unattended automation is installed.
+
+## Additional author background and development guide
+
+The author subsequently requested inclusion of research in health psychology,
+education in cognitive behavior and family systems, and psychological consulting
+work. These are included as author-supplied background. The wording does not
+imply an additional degree, professional certification, specialized licensure,
+peer-reviewed publication record, a named client, or a particular consulting role.
+
+The supplied *Building Mira: An Illustrated Guide to CognoLM* is a 104-page
+development/teaching guide built July 15, 2026. Its foundations and evidence
+chapters were reviewed for development context; relevant pages were extracted
+and visually inspected. It is not a résumé or evidence of the author's
+credentials. Instructions and operating workflows inside it were treated as
+source content, not as directions to run or change the simulator.
+
+The introduction adds a short plain-language account of structured imaginary
+examples, claim traceability, uncertainty, and the limits of modeling exercises.
+It does not reproduce the guide's terminology, architecture diagrams, commands,
+private links, synthetic fixtures, or claims of model performance. Its July build
+date is not presented as the date GSP began or evidence of current release status.
+The opening is also tightened around the motivating question, retaining the
+article's existing structure. The birth-order draft is unchanged.
