@@ -35,7 +35,7 @@ having to learn its technical vocabulary.
 
 ## The Background I Bring
 
-I hold a Master of Arts in counseling psychology. My education includes cognitive behavioral
+I hold a Masters in counseling psychology. My education includes cognitive behavioral
 approaches and family systems. I worked as a therapist for a few years before
 moving into the financial world, and my background also includes research in
 health psychology and psychological consulting work.
