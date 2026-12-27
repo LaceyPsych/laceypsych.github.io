@@ -8,8 +8,23 @@ tags: ["work", "artificial intelligence", "uncertainty", "identity", "stress"]
 series: ["Generative Systems Psychology"]
 summary: "Nadia likes the new AI tool. She is less certain what its success will mean for her job. When work changes, competence and security can stop feeling like the same thing."
 description: "A research-informed essay about AI, work uncertainty, professional identity, and how experience, resources, employer decisions, and bodily strain interact when expertise stops feeling secure."
-review_status: "draft — pending author review; not for publication"
+review_status: "editorial refinements and source verification completed — pending final author approval"
 last_source_reviewed: 2026-12-26
+publication_type: "Applied GSP"
+primary_gsp_concept: "Constraint Architecture"
+source_issue: "https://github.com/LaceyPsych/laceypsych.github.io/issues/91"
+knowledge_map_title: "The Road Shapes the Choice"
+knowledge_map_row: 68
+knowledge_map_relationship: "Applied workplace extension; does not replace the foundational map entry"
+corpus_snapshot: "a9f665816cef1a25119a78566317bdd65d3a773d"
+graph_anchors:
+  - constraint-architecture
+  - psychological-access
+  - context-activation
+  - cognitive-appraisal
+  - need
+  - generated-outputs-model
+  - prediction-error-learning
 theory_status: "Plain-language GSP interpretation; component evidence does not validate the complete account"
 source_ids:
   - src-brynjolfsson-li-raymond-2025-generative-ai-work
@@ -82,7 +97,8 @@ In a [2025 study of 5,172 customer-support agents](https://doi.org/10.1093/qje/q
 Erik Brynjolfsson, Danielle Li, and Lindsey Raymond examined the staggered
 introduction of an AI assistant. Issues resolved per hour increased by about
 15 percent on average. Less experienced workers benefited more; the most
-experienced workers saw small gains in speed and small declines in quality.
+experienced and highest-skilled workers saw small gains in speed and small
+declines in quality.
 Those findings concern one workplace and tool, not every occupation or a
 forecast of who will lose a job.
 
@@ -113,7 +129,8 @@ trying to make decisions without knowing which future to prepare for.
 
 Occupational-health research helps explain why that deserves attention. A
 [2019 review of longitudinal studies](https://www.sjweh.fi/article/3797) found
-moderate-quality evidence that job insecurity adversely affects mental health.
+moderate-quality evidence that job insecurity is likely to adversely affect mental
+health.
 The research predates the current wave of generative AI; it does not establish
 AI-specific effects or predict Nadia's health. Observational evidence also
 leaves questions about other influences and the direction of effects.
@@ -156,6 +173,9 @@ she values. Her worry is understandable; its consequences still matter.
 
 ## Adaptation Needs Somewhere to Happen
 
+A person's ability to adapt cannot be understood independently of the conditions
+that make adaptation possible.
+
 “Keep learning” can be useful advice. It becomes incomplete when the cost and
 conditions of learning disappear from view.
 
@@ -163,6 +183,11 @@ Does Nadia have access to approved tools? Is training part of paid work? What
 happens to her existing workload while she learns? Can she raise a concern about
 an inaccurate suggestion without appearing uncooperative? Who decides what
 counts as good performance after the tool is introduced?
+
+Knowing how to learn, being able to draw on that ability when tired or under
+pressure, and having time and permission to practice are different conditions.
+Someone may have the skill while struggling to use it, or be ready to use it
+without a practical opportunity to do so.
 
 These are practical questions about how an organization distributes time,
 authority, risk, and opportunity. Nadia cannot answer them by becoming more
@@ -207,7 +232,6 @@ headline as a personal instruction to start again.
 
 ## Experience in a Changing World
 
-The question here is different from why success sometimes fails to bring rest.
 Nadia's difficulty concerns the terms on which her work will be valued next.
 Those terms are partly outside her control.
 
