@@ -363,3 +363,39 @@ navigation link is included in this correction.
 
 Status: citation-repair PR in preparation. Public GSP theory and terminology
 work is deferred to the corpus and requires explicit publication authorization.
+
+
+## When Your Expertise Stops Feeling Secure — applied essay
+
+Reviewed and approved for publication December 26, 2026. The author read the
+refined draft and authorized release; article now has `draft: false`.
+
+- **Classification:** applied GSP, drawing on the LLM Wiki Expansion arc.
+- **Primary anchor:** `constraint-architecture`.
+- **Blog Knowledge Map:** order 68, *The Road Shapes the Choice*, verified in the
+  original workbook attached to issue #1 and its imported issue #91. This is an
+  author-selected workplace application of the mapped direction, not a new
+  numbered row or replacement of the foundational essay.
+- **Canonical baseline:** `a9f665816cef1a25119a78566317bdd65d3a773d`.
+- **Supporting existing anchors:** `psychological-access`, `context-activation`,
+  `cognitive-appraisal`, `need` (including need-conflict vocabulary),
+  `generated-outputs-model`, `prediction-error-learning`.
+- **Public explanation:** adaptation depends on the conditions that make it
+  possible. Competence, momentary ability to use it, and practical opportunity
+  remain distinct. No new formal definitions are released.
+- **Illustrative pathway:** useful tool and uncertain staffing -> questions about
+  income, recognition, and security -> preparation -> reduced recovery -> a
+  difficult interaction interpreted as a need for further preparation. This is a
+  possible fictional pattern, not an established causal sequence or evidence of
+  a live recursive simulator implementation.
+
+Article-local bibliographic keys (no corpus source nodes added):
+
+| Reference key | Public source | Supported claim and limit |
+|---|---|---|
+| `src-brynjolfsson-li-raymond-2025-generative-ai-work` | Brynjolfsson, Li & Raymond (2025), DOI 10.1093/qje/qjae044 | Staggered AI deployment among 5,172 support agents; about 15% more issues resolved per hour on average, with heterogeneous effects. One setting; not a displacement forecast. |
+| `src-gmyrek-2025-genai-exposure-index` | Gmyrek et al. (2025), ILO Working Paper 140, DOI 10.54394/HETP0387 | Potential occupational exposure and task transformation; not a count of jobs lost or a guarantee of security. |
+| `src-ronnblad-2019-precarious-employment-mental-health` | Rönnblad et al. (2019), DOI 10.5271/sjweh.3797 | Moderate-quality longitudinal evidence on job insecurity and mental health; predates current generative AI, with observational limits. |
+
+Detailed checks and editorial disposition:
+`docs/editorial/2026-12-26-ai-work-uncertainty-review.md`.
