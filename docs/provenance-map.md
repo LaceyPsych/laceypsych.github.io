@@ -365,10 +365,10 @@ Status: citation-repair PR in preparation. Public GSP theory and terminology
 work is deferred to the corpus and requires explicit publication authorization.
 
 
-## When Your Expertise Stops Feeling Secure — applied draft
+## When Your Expertise Stops Feeling Secure — applied essay
 
-Reviewed December 26, 2026. Article remains `draft: true`; editorial refinements
-are complete, with final author approval and publication still pending.
+Reviewed and approved for publication December 26, 2026. The author read the
+refined draft and authorized release; article now has `draft: false`.
 
 - **Classification:** applied GSP, drawing on the LLM Wiki Expansion arc.
 - **Primary anchor:** `constraint-architecture`.

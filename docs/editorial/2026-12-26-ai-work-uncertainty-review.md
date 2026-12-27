@@ -1,8 +1,9 @@
 # AI, work, and uncertainty: draft source review
 
-Status: unpublished author-review draft. User selected this topic after asking
-for a new essay about AI's impact on work and uncertainty. No authorization to
-publish or distribute has been given. Birth-order draft remains on hold.
+Status: author approved publication on December 26, 2026, after reading the
+refined draft. User selected this topic for an essay about AI's impact on work
+and uncertainty. The birth-order draft remains on hold. Earlier draft-stage
+checks below are retained as the review record.
 
 ## Editorial center
 
@@ -158,3 +159,14 @@ prior draft after whitespace normalization. Reading target remains 8–10 minute
 - The removed comparison is absent. Internal theoretical metadata is not rendered
   in the public article. Both unpublished essays remain absent from production
   routes and RSS. No published article or birth-order draft is changed.
+
+## Publication authorization — December 26, 2026
+
+The author read the full refined draft and explicitly requested publication.
+Set `draft: false` and updated review status; publication date remains December
+26, 2026. Narrative, title, ending, and research claims are unchanged. The
+birth-order essay remains `draft: true`. No social posts are sent.
+
+Publication build passes (102 generated pages). Approved article body is
+unchanged; homepage, route, and RSS include the essay; rendered reading time
+is nine minutes. Birth-order draft remains absent. Whitespace check passes.

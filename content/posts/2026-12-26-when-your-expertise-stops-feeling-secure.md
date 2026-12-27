@@ -2,13 +2,13 @@
 title: "When Your Expertise Stops Feeling Secure"
 date: 2026-12-26
 author: Lacey
-draft: true
+draft: false
 slug: "when-your-expertise-stops-feeling-secure"
 tags: ["work", "artificial intelligence", "uncertainty", "identity", "stress"]
 series: ["Generative Systems Psychology"]
 summary: "Nadia likes the new AI tool. She is less certain what its success will mean for her job. When work changes, competence and security can stop feeling like the same thing."
 description: "A research-informed essay about AI, work uncertainty, professional identity, and how experience, resources, employer decisions, and bodily strain interact when expertise stops feeling secure."
-review_status: "editorial refinements and source verification completed — pending final author approval"
+review_status: "author-approved for publication; editorial and source checks completed"
 last_source_reviewed: 2026-12-26
 publication_type: "Applied GSP"
 primary_gsp_concept: "Constraint Architecture"
